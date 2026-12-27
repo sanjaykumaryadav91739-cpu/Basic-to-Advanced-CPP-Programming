@@ -1,0 +1,16 @@
+#include<iostream>
+using namespace std;
+int main(){
+    string s;
+    getline(cin,s);
+    int start=0,end=s.size()-1;
+    while(start<end){
+        int temp=s[start];
+            s[start]=s[end];
+            s[end]=temp;
+        start++,end--;
+    }
+    cout<<s;
+    return 0;
+
+}
