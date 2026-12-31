@@ -38,3 +38,7 @@ int main(){
     cout<<"Maximum profit of thief:"<<max(take_0th_index_house,take_1st_index_house);
     return 0;
 }
+
+// Enter size of House:4
+// Enter house number:1 2 3 1
+// Maximum profit of thief:4
